@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Earn</title>
+</head>
+
+<body style="text-align:center; font-family:sans-serif;">
+
+    <h2>Click Ads to Earn</h2>
+
+    <button onclick="earn()">Click Ad</button>
+
+    <p id="money">Balance: $0.00</p>
+
+    <script>
+        let balance = 0;
+
+        function earn() {
+            balance += 0.01;
+            document.getElementById("money").innerText = "Balance: $" + balance.toFixed(2);
+        }
+    </script>
+
+</body>
+</html>
